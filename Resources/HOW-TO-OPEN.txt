@@ -1,0 +1,17 @@
+One Lock: install
+
+1. Drag "One Lock" onto the Applications folder.
+2. Open Applications and double-click One Lock.
+
+macOS will say it can't check the app, because it isn't from the App Store
+or a registered developer. To open it once:
+
+  macOS 15 or later: System Settings > Privacy & Security, scroll down,
+                     click "Open Anyway" next to One Lock, then confirm.
+  macOS 13 or 14:    right-click One Lock > Open > Open.
+
+After that it opens normally. A lock appears in the menu bar and asks you
+to create a 4 to 8 digit PIN. Then click the lock > Settings > Add apps.
+
+Works on any Mac (Apple silicon or Intel) with macOS 13 Ventura or later.
+Everything stays on the Mac. Nothing is sent anywhere.
